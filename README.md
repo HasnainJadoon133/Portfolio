@@ -1,4 +1,4 @@
-# Hasnain Khan — Interactive 3D Pixel-Dither Portfolio
+# Hasnain Khan Interactive 3D Pixel-Dither Portfolio
 
 A humanized, editorial 1-bit pixel-dither & interactive 3D portfolio built for **Hasnain Khan** (Customer Service Representative, Sales Team Lead, and BSc Artificial Intelligence Undergraduate), inspired by the monochrome reading-room aesthetic of **Lacuna**.
 
